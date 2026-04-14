@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - '3000:3000'
+    env_file:
+      - .env.local
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+
+# Note: Supabase is hosted on supabase.io (cloud) for this portfolio project.
+# In a real production setup, you would add self-hosted Supabase services here.
+# See: https://supabase.com/docs/guides/self-hosting/docker
