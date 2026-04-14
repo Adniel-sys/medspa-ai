@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glow Medispa AI — Portfolio Documentation</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 13px;
+      line-height: 1.7;
+      color: #1e293b;
+      background: #fff;
+      padding: 48px 64px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* Cover */
+    .cover {
+      text-align: center;
+      padding: 60px 0 48px;
+      border-bottom: 2px solid #0d9488;
+      margin-bottom: 40px;
+    }
+    .cover .badge {
+      display: inline-block;
+      background: #ccfbf1;
+      color: #0f766e;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+    .cover h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .cover .subtitle {
+      font-size: 14px;
+      color: #64748b;
+      margin-bottom: 24px;
+    }
+    .cover .meta {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      font-size: 12px;
+      color: #64748b;
+    }
+    .cover .meta span strong {
+      color: #0f172a;
+      display: block;
+      font-size: 13px;
+    }
+
+    /* Sections */
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0f766e;
+      margin-top: 36px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    h3 {
+      font-size: 13px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-top: 20px;
+      margin-bottom: 6px;
+    }
+    p {
+      margin-bottom: 10px;
+      color: #334155;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+    li {
+      margin-bottom: 4px;
+      color: #334155;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 12px;
+    }
+    th {
+      background: #f1faf9;
+      color: #0f766e;
+      font-weight: 700;
+      text-align: left;
+      padding: 8px 12px;
+      border: 1px solid #e2e8f0;
+    }
+    td {
+      padding: 7px 12px;
+      border: 1px solid #e2e8f0;
+      color: #334155;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: #f8fafc; }
+
+    /* Code / architecture */
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 16px 20px;
+      border-radius: 8px;
+      font-family: 'Consolas', monospace;
+      font-size: 11px;
+      line-height: 1.8;
+      margin: 12px 0 16px;
+      overflow-x: auto;
+    }
+
+    /* Callout boxes */
+    .callout {
+      border-left: 3px solid #0d9488;
+      background: #f0fdf9;
+      padding: 10px 16px;
+      border-radius: 0 6px 6px 0;
+      margin: 12px 0;
+      font-size: 12px;
+      color: #134e4a;
+    }
+    .callout strong { color: #0f766e; }
+
+    .warning {
+      border-left: 3px solid #f59e0b;
+      background: #fffbeb;
+      padding: 10px 16px;
+      border-radius: 0 6px 6px 0;
+      margin: 12px 0;
+      font-size: 12px;
+      color: #78350f;
+    }
+
+    /* Challenge cards */
+    .challenge {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .challenge .challenge-title {
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+    .challenge .problem { color: #64748b; font-size: 12px; margin-bottom: 4px; }
+    .challenge .solution { color: #0f766e; font-size: 12px; }
+    .challenge .label {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 2px;
+    }
+    .label-problem { color: #ef4444; }
+    .label-solution { color: #0d9488; }
+
+    /* Footer */
+    .footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #94a3b8;
+    }
+
+    /* Print */
+    @media print {
+      body { padding: 32px 48px; }
+      h2 { page-break-after: avoid; }
+      .challenge { page-break-inside: avoid; }
+      table { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cover -->
+  <div class="cover">
+    <div class="badge">Portfolio Project</div>
+    <h1>Glow Medispa AI</h1>
+    <p class="subtitle">AI-Powered Appointment + Automation + Smart Assignment System<br/>Med Spa Clinic · Philippines Market</p>
+    <div class="meta">
+      <span><strong>Daniel Dumanat</strong>Developer</span>
+      <span><strong>GitHub</strong>github.com/Adniel-sys/medspa-ai</span>
+      <span><strong>Demo Login</strong>admin@glowmedispa.ph / Demo@1234</span>
+    </div>
+  </div>
+
+  <!-- Overview -->
+  <h2>Project Overview</h2>
+  <p>
+    Glow Medispa AI is a full-stack appointment management system built for a fictional Med Spa clinic in the Philippines.
+    The project simulates a production-grade system that combines AI decision-making, real-time automation, and a role-based
+    admin dashboard — designed to replace manual scheduling and follow-up workflows in a clinic setting.
+  </p>
+  <div class="callout">
+    <strong>Note:</strong> This is a portfolio project. It is not live but is fully functional when run locally using the setup instructions in the README.
+  </div>
+
+  <!-- Problem -->
+  <h2>Problem It Solves</h2>
+  <p>A typical med spa clinic in the Philippines manages appointments manually:</p>
+  <ul>
+    <li>Staff assignment is done by the receptionist based on memory or a whiteboard</li>
+    <li>Confirmation and reminder messages are sent manually via text</li>
+    <li>Follow-up messages after a visit rarely happen consistently</li>
+    <li>When a client cancels, no one notifies the next client waiting for that slot</li>
+  </ul>
+  <p>This system automates all of that — from the moment a client books online to the follow-up SMS sent hours after their visit.</p>
+
+  <!-- Features -->
+  <h2>Key Features</h2>
+
+  <h3>1. Public Booking Wizard (4 Steps)</h3>
+  <p>A client-facing booking page accessible without an account. The client selects a service, picks a date and time from live-available slots, enters their contact information, and receives a booking confirmation. Error handling shows both a toast notification and inline message if the booking fails, with a "Try Again" button.</p>
+
+  <h3>2. AI Smart Assignment (Groq)</h3>
+  <p>Every booking triggers a Groq AI call (<strong>llama-3.3-70b-versatile</strong>) that evaluates qualified staff, checks schedule conflicts, calculates workload scores, and selects the best available room. The AI returns a structured JSON decision with a confidence score and reasoning that is stored per appointment and visible in the admin dashboard. A round-robin fallback runs silently if the AI call fails.</p>
+
+  <h3>3. Make.com Automation (3 Scenarios)</h3>
+  <table>
+    <tr><th>Scenario</th><th>Trigger</th><th>What Happens</th></tr>
+    <tr><td><strong>Confirmation</strong></td><td>Appointment confirmed</td><td>SMS + email sent immediately, 24h reminder, 1h reminder</td></tr>
+    <tr><td><strong>Follow-up</strong></td><td>Appointment completed</td><td>Groq generates personalized Taglish SMS, sent 2h after visit</td></tr>
+    <tr><td><strong>Cancellation</strong></td><td>Appointment cancelled</td><td>Finds pending clients for same slot → confirms them → sends confirmation</td></tr>
+  </table>
+
+  <h3>4. Admin Dashboard</h3>
+  <ul>
+    <li><strong>Overview</strong> — KPI cards (today's bookings, revenue, pending, staff utilization) + realtime activity feed</li>
+    <li><strong>Appointments</strong> — Full list with client search, filters (status/staff/service), pagination, and status transitions</li>
+    <li><strong>Analytics</strong> — Line, bar, pie, and horizontal bar charts using Recharts + CSV export</li>
+    <li><strong>Settings</strong> — Staff, services, rooms CRUD + waitlist view</li>
+  </ul>
+
+  <h3>5. Role-Based Access Control</h3>
+  <table>
+    <tr><th>Feature</th><th>Admin</th><th>Staff</th></tr>
+    <tr><td>View all appointments</td><td>✅</td><td>❌</td></tr>
+    <tr><td>View own schedule</td><td>✅</td><td>✅</td></tr>
+    <tr><td>Change appointment status</td><td>✅</td><td>✅ (own only)</td></tr>
+    <tr><td>Manage staff / services / rooms</td><td>✅</td><td>❌</td></tr>
+    <tr><td>View analytics</td><td>✅</td><td>❌</td></tr>
+  </table>
+  <p>Access is enforced at two layers: Supabase Row Level Security (RLS) policies at the database level, and Next.js middleware at the application level.</p>
+
+  <!-- Architecture -->
+  <h2>Technical Architecture</h2>
+<pre>
+Client Browser
+      │
+      ▼
+Next.js 14 (App Router)
+      │
+      ├── Server Components ──► Supabase PostgreSQL (data queries)
+      ├── Client Components ──► Supabase Realtime (live updates)
+      └── API Routes
+               │
+               ▼
+      Supabase Edge Functions (Deno)
+               │
+     ┌─────────┴──────────────┐
+     ▼                        ▼
+Groq AI API             Make.com Webhooks
+llama-3.3-70b                 │
+Smart Assignment        ┌─────┴─────┐
+Follow-up SMS           ▼           ▼
+                   Semaphore     Resend
+                  (SMS · PH)    (Email)
+</pre>
+
+  <!-- Tech Stack -->
+  <h2>Tech Stack</h2>
+  <table>
+    <tr><th>Layer</th><th>Technology</th><th>Purpose</th></tr>
+    <tr><td>Frontend</td><td>Next.js 14 (App Router)</td><td>Server + client rendering, routing, API routes</td></tr>
+    <tr><td>Language</td><td>TypeScript</td><td>Type safety across the full codebase</td></tr>
+    <tr><td>Styling</td><td>Tailwind CSS + shadcn/ui</td><td>Utility-first CSS + accessible component library</td></tr>
+    <tr><td>Database</td><td>Supabase (PostgreSQL)</td><td>Data storage, RLS policies, authentication</td></tr>
+    <tr><td>Realtime</td><td>Supabase Realtime</td><td>Live dashboard updates via WebSocket</td></tr>
+    <tr><td>Edge Functions</td><td>Supabase (Deno runtime)</td><td>Serverless API functions deployed globally</td></tr>
+    <tr><td>AI</td><td>Groq API (llama-3.3-70b-versatile)</td><td>Staff assignment decisions + Taglish SMS generation</td></tr>
+    <tr><td>Automation</td><td>Make.com</td><td>Multi-step notification and confirmation workflows</td></tr>
+    <tr><td>SMS</td><td>Semaphore</td><td>Philippine SMS delivery (09XXXXXXXXX format)</td></tr>
+    <tr><td>Email</td><td>Resend</td><td>Transactional email delivery</td></tr>
+    <tr><td>Charts</td><td>Recharts</td><td>Analytics visualizations</td></tr>
+    <tr><td>Validation</td><td>Zod + React Hook Form</td><td>Runtime schema validation + form state management</td></tr>
+  </table>
+
+  <!-- Challenges -->
+  <h2>Challenges & How I Solved Them</h2>
+
+  <div class="challenge">
+    <div class="challenge-title">1. Groq Model Deprecation</div>
+    <div class="label label-problem">Problem</div>
+    <div class="problem">The original AI model (llama3-8b-8192) was decommissioned by Groq mid-project, causing all smart-assign calls to return HTTP 400 errors.</div>
+    <div class="label label-solution">Solution</div>
+    <div class="solution">Updated both Edge Functions to llama-3.3-70b-versatile and redeployed. The 70B model also improved JSON output reliability — it follows strict format instructions more consistently than the 8B model, reducing fallback triggers.</div>
+  </div>
+
+  <div class="challenge">
+    <div class="challenge-title">2. Make.com HTTP Module URL Mangling</div>
+    <div class="label label-problem">Problem</div>
+    <div class="problem">Make.com's HTTP module mangles URLs containing parentheses, breaking PostgREST join syntax (e.g. clients(full_name,phone)), returning empty data despite a valid query.</div>
+    <div class="label label-solution">Solution</div>
+    <div class="solution">Created a dedicated get-waitlist Edge Function. Make.com calls it with simple key-value query parameters (service_id, scheduled_at), and the function handles the complex DB query internally using the service role key.</div>
+  </div>
+
+  <div class="challenge">
+    <div class="challenge-title">3. Supabase Secret Management Bug</div>
+    <div class="label label-problem">Problem</div>
+    <div class="problem">The Make.com cancellation webhook URL was stored as a raw token instead of the full URL due to a Supabase dashboard UI bug that appeared to save but did not update the value.</div>
+    <div class="label label-solution">Solution</div>
+    <div class="solution">Used the Supabase CLI (supabase secrets set) to force the correct value, bypassing the dashboard UI entirely. Verified with supabase secrets list to confirm the digest changed.</div>
+  </div>
+
+  <div class="challenge">
+    <div class="challenge-title">4. JWT Header Length Rejected by Make.com</div>
+    <div class="label label-problem">Problem</div>
+    <div class="problem">Make.com rejected HTTP requests with a Supabase JWT in the Authorization header, throwing "Invalid value for header" due to the token length.</div>
+    <div class="label label-solution">Solution</div>
+    <div class="solution">Redeployed all Make.com-facing Edge Functions with the --no-verify-jwt flag, removing the Authorization header requirement. Documented as a known security trade-off acceptable for demo scope only.</div>
+  </div>
+
+  <!-- Decisions -->
+  <h2>Key Technical Decisions</h2>
+
+  <h3>Why Groq instead of OpenAI?</h3>
+  <p>Groq offers a free tier with fast inference speeds. For a portfolio project, this avoids billing while still demonstrating real AI integration with a production-grade LLM.</p>
+
+  <h3>Why Make.com for automation?</h3>
+  <p>Make.com allows building visual automation workflows without managing a message queue or scheduler. It also demonstrates no-code/automation tool proficiency — a skill directly relevant to tech VA and operations roles.</p>
+
+  <h3>Why a dedicated get-waitlist Edge Function?</h3>
+  <p>A workaround for Make.com's HTTP module limitations. Rather than fighting the tool, a clean server-side function was created that accepts simple inputs and handles the complex query internally. This is a real architectural decision made during debugging, not a tutorial pattern.</p>
+
+  <!-- Limitations -->
+  <h2>Known Limitations</h2>
+  <div class="warning">
+    <strong>Portfolio scope:</strong> The following are intentional trade-offs, not oversights.
+  </div>
+  <ul>
+    <li>No automated tests — all flows manually verified end-to-end</li>
+    <li>Make.com free tier limits automation runs per month</li>
+    <li>Semaphore free tier limits SMS to 5 per day</li>
+    <li><code>--no-verify-jwt</code> on Edge Functions is acceptable for demo only; production would use a shared secret</li>
+    <li>AI assignment logic is workload-balancing based, not trained on clinic-specific historical data</li>
+  </ul>
+
+  <!-- Footer -->
+  <div class="footer">
+    <span>Glow Medispa AI — Portfolio Documentation</span>
+    <span>github.com/Adniel-sys/medspa-ai</span>
+  </div>
+
+</body>
+</html>
